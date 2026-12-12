@@ -2,6 +2,8 @@
 
 <a name="从一条发明人反馈开始"></a>
 
+<a name="绿洲慧写--oasisintwrite"></a>
+
 # 换铝壳就更耐热吗？
 
 > “样机外壳已经换成铝材，耐热测试还没做。”
@@ -68,7 +70,7 @@
 
 ## 反馈与服务
 
-- **试做碰到困难**　到 [Skills 反馈](https://github.com/Tina-patentpro/oasis-patent-skills/issues) 或 [工作流反馈](https://github.com/Tina-patentpro/oasis-dify-workflows/issues) 说明版本、卡住的步骤和预期结果。**公开页面只用虚构示例，请勿提交未公开发明、客户材料或凭据。**
+- **试做碰到困难**　打开 [Skills 建议表](https://github.com/Tina-patentpro/oasis-patent-skills/issues/new?template=feature_request.yml) 或 [工作流建议表](https://github.com/Tina-patentpro/oasis-dify-workflows/issues/new?template=feature_request.yml)。登录 GitHub 后，写标题、希望改进的步骤，以及页面或版本、目标和第一个难点，再勾选两项确认。可选填同事能否接手、换题后能否再用。**仅用虚构内容，不贴原稿、客户材料、填好的表或凭据。**
 - **个人在线作业**　[进入专业工作台](https://app.oasisintwrite.com/)，登录后先核对服务、资料去向和费用。
 - **团队咨询、培训、试点或私有部署评估**　[联系官方顾问](https://oasisintwrite.com/contact/)。先说明业务环节和环境要求，收费范围与价格另行确认。
 
