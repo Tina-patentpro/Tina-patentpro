@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="256" viewBox="0 0 1120 256" role="img" aria-labelledby="title desc">
+<title id="title">绿洲慧写 · 发明人手册</title>
+<desc id="desc">记录仪外壳、采集板与底座的分解示意图。</desc>
+<defs>
+ <linearGradient id="base" x1="0" y1="0" x2="1" y2=".28">
+  <stop stop-color="#082d35"/><stop offset=".5" stop-color="#0c3940"/><stop offset="1" stop-color="#095256"/>
+ </linearGradient>
+ <linearGradient id="lit" x1="0" y1="0" x2="1" y2=".85">
+  <stop stop-color="#effff6"/><stop offset="1" stop-color="#8defcf"/>
+ </linearGradient>
+ <linearGradient id="rim"><stop stop-color="#0b4e54"/><stop offset="1" stop-color="#19776f"/></linearGradient>
+ <linearGradient id="mask"><stop stop-color="white" stop-opacity="0"/><stop offset=".55" stop-color="white"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+  <path d="M0 32V0H32" fill="none" stroke="#bfffea" stroke-opacity=".15"/>
+  <circle cx="0" cy="0" r="1.2" fill="#adffe4" fill-opacity=".42"/>
+ </pattern>
+ <mask id="fade"><rect width="630" height="256" x="490" fill="url(#mask)"/></mask>
+ <clipPath id="edge"><rect width="1120" height="256" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#edge)" stroke-linecap="round" stroke-linejoin="round">
+ <rect width="1120" height="256" fill="url(#base)"/>
+ <rect x="490" width="630" height="256" fill="url(#grid)" mask="url(#fade)"/>
+ <path d="M612 40h18m-9-9v18m-9 167h18m-9-9v18m432-185h18m-9-9v18m-9 167h18m-9-9v18" fill="none" stroke="#9fefd9" stroke-width="1.7" opacity=".65"/>
+ <g transform="translate(59,46)">
+  <path d="M0 22l23 12 23-12v8L23 42 0 30z" fill="#64ebc7"/>
+  <path d="M0 15L23 3l23 12-23 12Z" fill="#ebfff6"/>
+  <path d="M15 15l8-4.5 8 4.5-8 4.5Z" fill="#087366"/>
+  <circle cx="41" cy="3" r="4.5" fill="#ffc46c"/>
+ </g>
+ <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',Arial,sans-serif">
+  <text x="120" y="79" fill="#ecfff7" font-size="33" font-weight="600" letter-spacing="2">绿洲慧写</text>
+  <text x="278" y="78" fill="#9ae4d0" font-family="Arial, sans-serif" font-size="30" font-weight="500" letter-spacing=".6">OasisIntWrite</text>
+  <text x="56" y="187" font-size="76" font-weight="700" letter-spacing="1" fill="#f6fff9">发明人手册</text>
+ </g>
+ <path d="M673 87l201-86M673 208L1056 48M729 256L1055 124M720 73l299 156M654 125l236 125" fill="none" stroke="#70ebcb" stroke-width="1" opacity=".28"/><path d="M714 71v113M847 11v146M990 81v119M854 140v99" fill="none" stroke="#89dec4" stroke-width="1.6" stroke-dasharray="4 7" opacity=".77"/><path d="M713 150L856 221 991 162V180Q991 185 985 188L865 240Q856 244 848 240L719 177Q713 174 713 168Z" fill="url(#rim)" stroke="#74efd0" stroke-width="2.2" /><path d="M856 202v40M714 154l142 69 133-58" fill="none" stroke="#5bc5ab" stroke-width="1.8" /><path d="M716 149L836 97Q843 94 850 97L987 160Q995 164 986 168L865 221Q857 225 849 221L716 157Q708 153 716 149Z" fill="#0b2e33" stroke="#74efd0" stroke-width="2.2" /><path d="M730 153l115-49 129 60-117 50Z" fill="#17575a" stroke="#58b9aa" stroke-width="1.7" /><path d="M756 183l20 10v8l-20-10Z" fill="#0b2e33" stroke="#74efd0" stroke-width="1.5" /><path d="M948 186v9m6-12v9m6-12v9m6-12v9m6-12v9" fill="none" stroke="#74efd0" stroke-width="2" /><path d="M729 122L844 73l130 60v7L858 192l-129-62Z" fill="#087969" stroke="#c3fbe8" stroke-width="2" /><path d="M729 122l115-49 130 60-116 51Z" fill="#0a635d" stroke="#74efd0" stroke-width="2.3" /><path d="M761 126l31 15 30-13m-33 11l-10 4m29 0l32 15 22-10 18 8 33-15m-103-35l19 9m57 11l18-8 20 9m-125-19l16 8" fill="none" stroke="#7bddb9" stroke-width="2" /><path d="M813 128l47-21 43 20v9l-47 22-43-21Z" fill="#0b2e33" stroke="#d5fff0" stroke-width="1.6" /><path d="M813 128l47-21 43 20-47 21Z" fill="#196269" stroke="#f7fffa" stroke-width="2.2" /><path d="M830 127l29-12 26 12-29 13Z" fill="#725f45" stroke="#ffbe65" stroke-width="1.5" /><circle cx="749" cy="122" r="3.3" fill="#ffbe65" stroke="none" stroke-width="0"/><circle cx="856" cy="174" r="3.3" fill="#ffbe65" stroke="none" stroke-width="0"/><circle cx="950" cy="133" r="3.3" fill="#ffbe65" stroke="none" stroke-width="0"/><circle cx="800" cy="130" r="3.3" fill="#ffbe65" stroke="none" stroke-width="0"/><circle cx="883" cy="157" r="3.3" fill="#ffbe65" stroke="none" stroke-width="0"/><circle cx="904" cy="138" r="3.3" fill="#ffbe65" stroke="none" stroke-width="0"/><path d="M728 73v49m224-37v44M856 123v51" fill="none" stroke="#ffcc7a" stroke-width="1.9" stroke-dasharray="4 5"/><path d="M713 69L847 17 991 80v12Q991 96 985 99L866 152Q856 156 847 152L719 90Q713 87 713 81Z" fill="url(#rim)" stroke="#f7fffa" stroke-width="2" /><path d="M717 65L836 14Q844 10 852 14L986 76Q997 81 986 86L866 139Q856 143 847 139L717 76Q706 71 717 65Z" fill="url(#lit)" stroke="#f7fffa" stroke-width="2.5" /><path d="M856 142v10M764 72l73-32q7-3 14 1l82 37q6 3 0 6l-74 33q-6 3-12 0l-82-39q-7-3-1-6Z" fill="none" stroke="#267e76" stroke-width="1.6" /><path d="M806 72l51 24m-40-29l51 24m-40-29l51 24m-40-29l51 24m-40-29l51 24" fill="none" stroke="#14766d" stroke-width="3.6" /><ellipse cx="735" cy="71" rx="6" ry="3.2" stroke="#adfbe8" stroke-width="1.7" fill="#104547"/><ellipse cx="844" cy="23" rx="6" ry="3.2" stroke="#adfbe8" stroke-width="1.7" fill="#104547"/><ellipse cx="970" cy="81" rx="6" ry="3.2" stroke="#adfbe8" stroke-width="1.7" fill="#104547"/><ellipse cx="856" cy="130" rx="6" ry="3.2" stroke="#adfbe8" stroke-width="1.7" fill="#104547"/><path d="M948 59l44-29h43m-296 107l-35 18h-40m260 47l54 23h42" fill="none" stroke="#ffbe65" stroke-width="2.1" /><circle cx="948" cy="59" r="4.2" fill="#ffbe65" stroke="#0b2e33" stroke-width="1.5"/><circle cx="739" cy="137" r="4.2" fill="#ffbe65" stroke="#0b2e33" stroke-width="1.5"/><circle cx="924" cy="202" r="4.2" fill="#ffbe65" stroke="#0b2e33" stroke-width="1.5"/>
+</g>
+</svg>

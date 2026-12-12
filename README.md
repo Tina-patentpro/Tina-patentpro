@@ -1,61 +1,82 @@
-# 绿洲慧写 · OasisIntWrite
+[![绿洲慧写 OasisIntWrite · 发明人手册，点此试写一份技术交底补充](docs/inventor-guide.svg)](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md)
 
-**把发明人的反馈整理成可追溯的改稿依据，把需要人判断的问题留给专业人员。**
+<a name="从一条发明人反馈开始"></a>
 
-这里汇集了绿洲慧写公开的专利工作规则、Dify 工作流设计和本地协作工具。你可以按手头任务选一条规则试读，也可以从流程设计和部署条件开始评估。
+# 换铝壳就更耐热吗？
 
-[免登录看演示](#免登录试用) · [找一条专利规则](https://github.com/Tina-patentpro/oasis-patent-skills) · [看工作流怎么设计](https://github.com/Tina-patentpro/oasis-dify-workflows) · [咨询演示与部署](https://oasisintwrite.com/contact/)
+> “样机外壳已经换成铝材，耐热测试还没做。”
 
-## 免登录试用
+原来的技术说明写的是“塑料外壳”。现在，代理师需要知道哪一句可以改，哪件事还得请研发确认。
 
-[![绿洲慧写官网实拍，OASIS-5 播放区和五步选择按钮](docs/demo/oasis-five-steps.png)](https://oasisintwrite.com/#oasis-5)
+**[试写交底补充 →](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md)**　[下载 Word 空白表](https://github.com/Tina-patentpro/oasis-patent-skills/raw/refs/heads/main/docs/inventor-handoff.docx)
 
-1. [打开官网五步演示](https://oasisintwrite.com/#oasis-5)。先点 **Optimize｜交底优化**，看怎样把原始材料和需要确认的问题分开。
-2. 再点 **Structure｜结构确认** 或 **Secure｜质量把关**，查看后续环节。可先看 [8 秒操作动图](docs/demo/oasis-five-steps.gif)。
-3. 想自己试读，就用下方的虚构反馈对照 [M10 技术沟通与确认](https://github.com/Tina-patentpro/oasis-patent-skills/blob/ff5caabbdc3c29a2c703bacb193450d495ee6c4a/skills/patent-technical-confirmation/SKILL.md)，写出一条追问、一条待确认项。
-
-以上体验无需登录或上传文件。[在线工作台](https://app.oasisintwrite.com/) 需登录，运行任务前请查看界面所示价格。
-
-## 从一条发明人反馈开始
-
-假设发明人补充：“样机外壳已经换成铝材，耐热测试还没做。”下面用这条**虚构示例**说明怎么追问、怎么改稿。
-
-| 原始反馈 | 还要确认什么 | 如何处理稿件 |
-| --- | --- | --- |
-| 外壳已经换成铝材 | 哪一版样机用了铝材？哪份图纸或材料清单可以核对？ | 核实版本与依据后，再修改材料和结构描述。 |
-| 耐热测试还没做 | 准备在什么条件下测试？谁负责补结果？ | 保留待确认项，等到有数据再写实测结论。 |
-
-想了解怎么记录原话、证据和修改意见，先读 [M10 技术沟通与确认](https://github.com/Tina-patentpro/oasis-patent-skills/blob/ff5caabbdc3c29a2c703bacb193450d495ee6c4a/skills/patent-technical-confirmation/SKILL.md)。想把这一步嵌入工作流，再看 [Flow-3-10 发明人沟通设计说明](https://github.com/Tina-patentpro/oasis-dify-workflows/blob/e1c170acc829ea4ae748ea81daa9b51eaf13e17a/workflows/flow-3-10-inventor-confirmation/NOTES.md)，核对节点、依赖与人工复核的位置。
-
-## 按你要做的事选择入口
-
-| 我想做什么 | 从哪里开始 |
-| --- | --- |
-| 整理发明人反馈、逐条分析审查意见，或做递交前复核 | [专利撰写 Skills](https://github.com/Tina-patentpro/oasis-patent-skills) 提供 15 个实验性候选包。先按任务读规则、输入要求和复核点。可从 [固定预发布](https://github.com/Tina-patentpro/oasis-patent-skills/releases/tag/2026.11.07-rc1) 下载，再看 [安装与试读](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/installation.md)。 |
-| 了解专利流程怎么拆步骤，评估 Dify 依赖与导入条件 | [Dify 工作流设计](https://github.com/Tina-patentpro/oasis-dify-workflows) 提供 12 份维护中的设计源。先查 [固定预发布](https://github.com/Tina-patentpro/oasis-dify-workflows/releases/tag/2026.11.07-rc1)，再按 [研读与导入指南](https://github.com/Tina-patentpro/oasis-dify-workflows/blob/main/docs/import-guide.md) 核对。 |
-
-## 反馈与团队交流
-
-- **反馈规则或流程问题**。请在 [Skills Issues](https://github.com/Tina-patentpro/oasis-patent-skills/issues)或 [Dify 工作流 Issues](https://github.com/Tina-patentpro/oasis-dify-workflows/issues) 提交。写清版本或提交、最小复现步骤、预期与实际。公开 Issue 请使用脱敏材料。
-- **了解演示、试点、培训、定制或私有化部署**。请通过 [官网联系页](https://oasisintwrite.com/contact/) 说明组织类型、希望验证的业务环节，以及内网、模型和数据权限要求。团队服务的范围和价格按实际需求确认。
+绿洲慧写给发明人的这道练习，无需登录、安装或上传文件。写完可对照交底说明、技术要素表和三条追问。
 
 <details>
-<summary>验证状态、数据与许可</summary>
+<summary><strong>展开看“更耐热”能不能写</strong></summary>
 
-Skills 已有静态与机械检查及有限的上游运行观察，完整包集的真实运行验收、新环境安装、专业审阅和用户接受仍待完成。工作流 YML 为本地维护的设计源，Dify 实例发布导出及导入、运行验证属于独立事项。详见 [Skills 验证说明](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/verification-and-limits.md) 和 [Dify 工作流验证说明](https://github.com/Tina-patentpro/oasis-dify-workflows/blob/main/docs/verification-and-limits.md)。
+现在还不能写“更耐热”。留言只说换了材料，没说是哪一版样机，也没有同等条件下的耐热对比结果。可以先标出原稿中的用料差异，请研发确认样机版本，另向测试负责人询问试验安排。
 
-专利输出需经专业人员复核后再用于递交。模型、检索和图像服务由使用方配置，费用及数据处理规则以所选服务为准。涉及未公开技术材料时，应核对模型请求的数据去向与保密要求。
+[对照填写示例和三条追问](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md#填写示例)
 
-Skills 和 Dify 工作流分别按各仓 LICENSE／NOTICE 声明采用 Apache-2.0。其他仓库、第三方组件和服务请核对各自声明。
+</details>
+
+<a name="按你要做的事选择入口"></a>
+
+## 你手里有什么材料？
+
+- **原稿和新消息**　用 [M10 整理反馈](https://github.com/Tina-patentpro/oasis-patent-skills/blob/ff5caabbdc3c29a2c703bacb193450d495ee6c4a/skills/patent-technical-confirmation/SKILL.md)，记下原句、改动和待确认的问题。
+- **笔记、草图或试验记录**　用 [M05 整理技术交底](https://github.com/Tina-patentpro/oasis-patent-skills/blob/ff5caabbdc3c29a2c703bacb193450d495ee6c4a/skills/patent-technical-disclosure/SKILL.md)，说清解决了什么问题、怎么做、依据在哪。
+- **已经写好的申请稿**　用 [M13 核对文稿](https://github.com/Tina-patentpro/oasis-patent-skills/blob/ff5caabbdc3c29a2c703bacb193450d495ee6c4a/skills/patent-final-check/SKILL.md)，检查名称、标号、附图和效果依据。
+
+任选一项即可。链接会打开固定版本的规则。申请文件仍需专业人员复核。
+
+<a name="免登录试用"></a>
+
+## 工具与演示
+
+[绿洲五步法演示](https://oasisintwrite.com/#oasis-5)　看一条交底怎样经过追问、结构确认和质量把关。
+
+**[专利 Skills](https://github.com/Tina-patentpro/oasis-patent-skills)**　按任务查找 15 个独立候选包。[固定预发布](https://github.com/Tina-patentpro/oasis-patent-skills/releases/tag/2026.11.07-rc1) · [安装与试读](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/installation.md)
+
+**[Dify 工作流](https://github.com/Tina-patentpro/oasis-dify-workflows)**　从发明人沟通示例读懂输入、处理和输出。[12 份设计源](https://github.com/Tina-patentpro/oasis-dify-workflows/releases/tag/2026.11.07-rc1) · [导入前检查](https://github.com/Tina-patentpro/oasis-dify-workflows/blob/main/docs/import-guide.md)
+
+**[DSH-Oasis 桌面工作台](https://github.com/Tina-patentpro/DSH-Oasis)**　查看桌面插件的源码和预览范围。上述两套资料均不含桌面安装包。
+
+<details>
+<summary><strong>展开看五步法界面与操作动图</strong></summary>
+
+[![官网实拍，绿洲五步法的播放区和五步选择按钮](docs/demo/oasis-five-steps.png)](https://oasisintwrite.com/#oasis-5)
+
+[打开官网演示](https://oasisintwrite.com/#oasis-5) · [看 8 秒操作动图](docs/demo/oasis-five-steps.gif)
+
+先看“交底优化”怎样区分原始材料和追问，再看“结构确认”和“质量把关”。拿铝壳样机举例，换了材料需要核对结构描述，性能变化还要另找证据。
 
 </details>
 
 <details>
-<summary>更多公开仓库</summary>
+<summary><strong>附图、工程图与开发工具</strong></summary>
 
-- 产品工程：[DSH-Oasis](https://github.com/Tina-patentpro/DSH-Oasis)、[DSH 专业工作台](https://github.com/Tina-patentpro/oasis-dsh-professional-workbench)、[Oasis 前端](https://github.com/Tina-patentpro/oasis-frontend)。
-- 专业工具与方法：[专利 Skill 蒸馏](https://github.com/Tina-patentpro/patent-skill-distillery)、[图像编辑器](https://github.com/Tina-patentpro/oasisintwrite_image_editor)。
-- 协作工具：[WorkBuddy 会话桥](https://github.com/Tina-patentpro/workbuddy-session-bridge/blob/main/README.md)。
-- 其他项目：[dsh-opentcs](https://github.com/Tina-patentpro/dsh-opentcs)、[ThinkBookFanControl-Smart](https://github.com/Tina-patentpro/ThinkBookFanControl-Smart)、[麦兜家庭学习](https://github.com/Tina-patentpro/maidou-grade1-family-learning)、[桌面教程](https://github.com/Tina-patentpro/desktop-tutorial)。
+- **整理图纸**　[专利附图工程预览](https://github.com/Tina-patentpro/oasis-patent-drawing-dify) · [单张参考图编辑](https://github.com/Tina-patentpro/oasisintwrite_image_editor) · [DWG 转 PDF](https://github.com/Tina-patentpro/oasisi-dwg-to-pdf)
+- **研究工作台**　[网页前端](https://github.com/Tina-patentpro/oasis-frontend) · [早期桌面原型](https://github.com/Tina-patentpro/oasis-dsh-professional-workbench)
+- **整理规则与协作**　[专利 Skill 蒸馏](https://github.com/Tina-patentpro/patent-skill-distillery) · [WorkBuddy 会话桥只读示例](https://github.com/Tina-patentpro/workbuddy-session-bridge/blob/main/README.md#先试本地只读演示)
+- [查看其他公开仓库](https://github.com/Tina-patentpro?tab=repositories)
+
+</details>
+
+<a name="反馈与团队交流"></a>
+
+## 反馈与服务
+
+- **试做碰到困难**　到 [Skills 反馈](https://github.com/Tina-patentpro/oasis-patent-skills/issues) 或 [工作流反馈](https://github.com/Tina-patentpro/oasis-dify-workflows/issues) 说明版本、卡住的步骤和预期结果。**公开页面只用虚构示例，请勿提交未公开发明、客户材料或凭据。**
+- **个人在线作业**　[进入专业工作台](https://app.oasisintwrite.com/)，登录后先核对服务、资料去向和费用。
+- **团队咨询、培训、试点或私有部署评估**　[联系官方顾问](https://oasisintwrite.com/contact/)。先说明业务环节和环境要求，收费范围与价格另行确认。
+
+<details>
+<summary>使用限制与许可</summary>
+
+阅读和下载上述公开资料无需付费。实际使用时，模型、检索、图像服务可能产生费用，数据去向取决于所选服务和配置。请先确认材料使用权限。
+
+[Skills 验证说明](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/verification-and-limits.md)与[工作流验证说明](https://github.com/Tina-patentpro/oasis-dify-workflows/blob/main/docs/verification-and-limits.md)分别说明静态检查、运行范围和未验证事项。两仓各自按 LICENSE 和 NOTICE 声明采用 Apache-2.0。其他仓库和第三方组件请查各自声明。
 
 </details>
