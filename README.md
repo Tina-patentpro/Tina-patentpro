@@ -46,13 +46,15 @@
 **[DSH-Oasis 桌面工作台](https://github.com/Tina-patentpro/DSH-Oasis)**　查看桌面插件的源码和预览范围。上述两套资料均不含桌面安装包。
 
 <details>
-<summary><strong>展开看五步法界面与操作动图</strong></summary>
+<summary><strong>查看五步法实拍与操作动图</strong></summary>
 
-[![官网实拍，绿洲五步法的播放区和五步选择按钮](https://raw.githubusercontent.com/Tina-patentpro/Tina-patentpro/main/docs/demo/oasis-five-steps.png)](https://oasisintwrite.com/#oasis-5)
+[看 8 秒操作动图](https://github.com/Tina-patentpro/Tina-patentpro/blob/main/docs/demo/oasis-five-steps.gif) · [看官网实拍](https://github.com/Tina-patentpro/Tina-patentpro/blob/main/docs/demo/oasis-five-steps.png)
 
-[播放 8 秒操作动图](https://raw.githubusercontent.com/Tina-patentpro/Tina-patentpro/refs/heads/main/docs/demo/oasis-five-steps.gif) · [查看静态截图](https://raw.githubusercontent.com/Tina-patentpro/Tina-patentpro/main/docs/demo/oasis-five-steps.png)
+实拍中，播放区旁可以选择步骤。以铝壳样机为例，先确认改了哪些结构，再单独列出缺少数据支持的性能变化。
 
-**看不到预览？** [从官网选择步骤](https://oasisintwrite.com/#oasis-5)，也可以直接[跟着虚构样机练习](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md)。外壳换成铝材后，先确认改了哪些结构，再单独列出缺少数据支持的性能变化。
+**预览加载不出时**，直接[从官网选择步骤](https://oasisintwrite.com/#oasis-5)或[跟着样机练习](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md)。
+
+也可以[下载主页 ZIP](https://github.com/Tina-patentpro/Tina-patentpro/archive/refs/heads/main.zip)，解压后进入 `docs/demo/`，打开 `oasis-five-steps.gif` 看动作，或打开同名 PNG 看截图。
 
 </details>
 
