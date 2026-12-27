@@ -37,7 +37,7 @@
 
 ## 工具与演示
 
-[绿洲五步法演示](https://oasisintwrite.com/#oasis-5)　看一条交底怎样经过追问、结构确认和质量把关。
+[在官网打开绿洲五步法](https://oasisintwrite.com/#oasis-5)　从“交底优化”看哪些信息还需要追问，再到“结构确认”和“质量把关”对照修改。
 
 **[专利 Skills](https://github.com/Tina-patentpro/oasis-patent-skills)**　按任务查找 15 个独立候选包。[固定预发布](https://github.com/Tina-patentpro/oasis-patent-skills/releases/tag/2026.11.07-rc1) · [安装与试读](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/installation.md)
 
@@ -48,11 +48,11 @@
 <details>
 <summary><strong>展开看五步法界面与操作动图</strong></summary>
 
-[![官网实拍，绿洲五步法的播放区和五步选择按钮](docs/demo/oasis-five-steps.png)](https://oasisintwrite.com/#oasis-5)
+[![官网实拍，绿洲五步法的播放区和五步选择按钮](https://raw.githubusercontent.com/Tina-patentpro/Tina-patentpro/main/docs/demo/oasis-five-steps.png)](https://oasisintwrite.com/#oasis-5)
 
-[打开官网演示](https://oasisintwrite.com/#oasis-5) · [看 8 秒操作动图](docs/demo/oasis-five-steps.gif)
+[播放 8 秒操作动图](https://raw.githubusercontent.com/Tina-patentpro/Tina-patentpro/refs/heads/main/docs/demo/oasis-five-steps.gif) · [查看静态截图](https://raw.githubusercontent.com/Tina-patentpro/Tina-patentpro/main/docs/demo/oasis-five-steps.png)
 
-先看“交底优化”怎样区分原始材料和追问，再看“结构确认”和“质量把关”。拿铝壳样机举例，换了材料需要核对结构描述，性能变化还要另找证据。
+**看不到预览？** [从官网选择步骤](https://oasisintwrite.com/#oasis-5)，也可以直接[跟着虚构样机练习](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md)。外壳换成铝材后，先确认改了哪些结构，再单独列出缺少数据支持的性能变化。
 
 </details>
 
