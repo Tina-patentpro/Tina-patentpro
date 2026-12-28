@@ -1,4 +1,4 @@
-[![绿洲慧写 OasisIntWrite · 发明人手册，点此试写一份技术交底补充](docs/inventor-guide.svg)](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md)
+[![绿洲慧写 OasisIntWrite · 发明人手册，点击查看免费技术交底补充模板](docs/inventor-guide.svg)](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md)
 
 <a name="从一条发明人反馈开始"></a>
 
@@ -6,13 +6,15 @@
 
 # 换铝壳就更耐热吗？
 
-> “样机外壳已经换成铝材，耐热测试还没做。”
+> 原稿写着“塑料外壳”。研发后来补充说“样机外壳已经换成铝材，耐热测试还没做。”
 
-原来的技术说明写的是“塑料外壳”。现在，代理师需要知道哪一句可以改，哪件事还得请研发确认。
+给代理师补充技术交底时，哪一句能改？还要找谁确认？
 
-**[试写交底补充 →](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md)**　[下载 Word 空白表](https://github.com/Tina-patentpro/oasis-patent-skills/raw/refs/heads/main/docs/inventor-handoff.docx)
+**[免费技术交底补充模板 →](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md)**　[看填写示例](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md#填写示例)
 
-绿洲慧写给发明人的这道练习，无需登录、安装或上传文件。写完可对照交底说明、技术要素表和三条追问。
+**[下载 Word 空表](https://github.com/Tina-patentpro/oasis-patent-skills/raw/refs/heads/main/docs/inventor-handoff.docx)** · [打印版 PDF](https://github.com/Tina-patentpro/oasis-patent-skills/raw/refs/heads/main/docs/inventor-handoff.pdf) · [复制文本](https://github.com/Tina-patentpro/oasis-patent-skills/blob/main/docs/inventor-handoff.md#空白交接单)
+
+这道虚构练习无需登录、安装或上传文件。请在本地填写，不要把真实材料或填好的表发到 GitHub。
 
 <details>
 <summary><strong>展开看“更耐热”能不能写</strong></summary>
